@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "UBank Digital",
+    "slug": "ubank-digital",
+    "scheme": "ubank",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "pk.ubankdigital.app"
+    },
+    "android": {
+      "package": "pk.ubankdigital.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow UBank Digital to unlock your account with Face ID."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

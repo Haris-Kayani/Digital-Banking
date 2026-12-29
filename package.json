@@ -1,0 +1,26 @@
+{
+  "name": "ubank-digital",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Haris Kayani",
+  "packageManager": "pnpm@10.34.10",
+  "scripts": {
+    "dev:api": "pnpm --filter @ubank/api dev",
+    "dev:mobile": "pnpm --filter @ubank/mobile dev",
+    "db:migrate": "pnpm --filter @ubank/api db:migrate",
+    "db:seed": "pnpm --filter @ubank/api db:seed",
+    "test": "pnpm --filter @ubank/api test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,md}\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.24.0",
+    "eslint": "^9.24.0",
+    "eslint-config-prettier": "^10.1.2",
+    "globals": "^16.0.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.30.1"
+  }
+}
